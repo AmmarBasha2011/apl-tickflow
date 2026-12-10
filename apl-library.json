@@ -3,7 +3,7 @@
  "package": "tickflow",
  "version": "1.0.0",
  "title": "مكتبة tickflow للغة APL",
- "description": "مكتبة tickflow للغة APL. كلمات عربية للغة APL تلف حزمة tickflow.",
+ "description": "بيانات الأسواق المالية عبر TickFlow بأسماء عربية: الأسعار والعمق.",
  "entry": "tickflow_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
